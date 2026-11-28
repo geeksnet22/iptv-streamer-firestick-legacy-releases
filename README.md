@@ -28,7 +28,7 @@ https://github.com/geeksnet22/iptv-streamer-firestick-legacy-releases/releases/l
 3. In Downloader, enter the code `3179931` (or `streamoraiptvplayer.com/legacy`), then install.
 4. To update, do the same again. Installing over the old app keeps your playlists and settings. The app also tells you when a newer version is out.
 
-Streamora Pro bought on another device unlocks here too: sign in with the same Streamora account.
+Streamora Pro for Fire TV, or for all apps, unlocks here too: sign in with the same Streamora account you bought it with.
 
 ## Website
 
